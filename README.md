@@ -2,18 +2,5 @@
 
 
 - 🔭 I’m currently working as a sound designer at Hidden Mountain, in Milano
-- 🌱 I’m learning about Middlewares (Wwise, FMOD), Game Engines (Unity3D, UE5), OOPLs (MAX.MSP, PureData)
-- 🧠 I'm interested in Experimental Sound Design, DSP, Procedural Audio, AV Installations
+- 🧠 I'm interested in multidisciplinary creative projects
 
-<!--
-**lucarigat/lucarigat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
